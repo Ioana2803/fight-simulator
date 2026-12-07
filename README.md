@@ -24,7 +24,6 @@ A turn-based browser fight game built with HTML, CSS, and JavaScript.
 - Initiative system determines attack order
 - Randomized attack and defense rolls each round
 - Fighter artwork with animated arena background
-- It does not have for now the game over dysplay, but it will be added
 
 ## 🛠️ Built With
 - HTML5
